@@ -33,5 +33,5 @@ print()
 
 print("缺失值數量：", stock2.isnull().sum())
 
-# 5. 將 stock2 存檔為 0520_stock1.csv
+
 stock2.to_csv('0520_stock1.csv', header=['Stock'])
